@@ -1,0 +1,139 @@
+/* Custom Brand Colors & Micro-Animation Antique Network */
+.text-cmedia-blue {
+    color: #1641b5 !important;
+}
+
+.text-cmedia-pink {
+    color: #f01869 !important;
+}
+
+.bg-cmedia-blue {
+    background-color: #1641b5 !important;
+}
+
+.bg-cmedia-blue:hover {
+    background-color: #0f2f8a !important;
+}
+
+@keyframes pantul {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(4px);
+    }
+}
+
+
+
+.gelembung-cart {
+    position: absolute;
+    top: 115%;
+    right: 6px;
+    background: #198754;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    animation: pantul 1.4s infinite;
+    z-index: 1050;
+    pointer-events: none;
+}
+
+.gelembung-cart::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    right: 14px;
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent transparent #198754 transparent;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: clip !important;
+}
+
+.badge,
+.btn,
+.btn-helpdesk-nav {
+    background-color: #1532a6 !important;
+    color: #ffffff !important;
+}
+
+.pill-harga {
+    white-space: normal;
+    word-break: normal;
+}
+
+@media (min-width: 992px) {
+    .border-lg-0 {
+        border: 0 !important;
+    }
+
+    .bg-lg-transparent {
+        background-color: transparent !important;
+    }
+
+    .rounded-lg-0 {
+        border-radius: 0 !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    #menuAntique {
+        width: 80% !important;
+        max-width: 310px !important;
+        background-color: #ffffff !important;
+        border-left: 3px solid #1532a6 !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    #menuAntique {
+        width: 80% !important;
+        max-width: 320px !important;
+        background-color: #ffffff !important;
+        color: #1e293b !important;
+        border-left: 3px solid #1532a6 !important;
+    }
+
+    #menuAntique a,
+    #menuAntique .text-cmedia-blue {
+        color: #1532a6 !important;
+    }
+
+    #menuAntique .text-cmedia-pink {
+        color: #f01869 !important;
+    }
+
+    #menuAntique .offcanvas-header {
+        background-color: #f8faff !important;
+        border-bottom: 1px solid #e2e8f0 !important;
+    }
+
+    #menuAntique .border-bottom,
+    #menuAntique .border-start {
+        border-color: rgba(255, 255, 255, 0.2) !important;
+    }
+
+    .hero-img-teknisi {
+        max-height: 410px;
+    }
+
+    @media (max-width: 767.98px) {
+        .hero-img-teknisi {
+            max-height: 250px;
+        }
+    }
+
+    .display-5 {
+        font-size: 1.75rem !important;
+    }
+}
